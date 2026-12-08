@@ -1,0 +1,19 @@
+name: CrazyParty
+version: 1.0.0
+main: CrazyBoy\CrazyParty\CrazyParty
+api: 5.0.0
+author: CrazyBoy
+description: Party system with FormAPI menus, invites and private party chat.
+softdepend:
+  - FormAPI
+commands:
+  party:
+    description: Open the party menu
+    usage: "/party"
+    aliases:
+      - p
+    permission: crazyparty.command
+permissions:
+  crazyparty.command:
+    description: Access to the /party command and its subcommands
+    default: true

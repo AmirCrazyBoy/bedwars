@@ -1,0 +1,22 @@
+countdown: 20
+respawn-delay: 5
+restart-delay: 10
+min-players: 0
+void-y: 10
+scorehud: true
+stats: true
+
+# Flying speed of the fireball item, in blocks per tick. Lower = slower fireball.
+fireball-speed: 1.4
+
+# Explosion knockback.
+# horizontal / vertical are the launch speed in blocks per tick at the centre of the blast
+# (they fall off towards the edge of the radius). Bigger number = stronger push.
+# fireball vertical also decides how high a fireball jump takes you.
+knockback:
+  fireball:
+    horizontal: 0.55
+    vertical: 1.4
+  tnt:
+    horizontal: 0.75
+    vertical: 1.25

@@ -1,0 +1,24 @@
+name: CrazyBedWars
+version: 1.0.0
+main: CrazyBoy\CrazyBedWars\CrazyBedWars
+api: 5.0.0
+author: CrazyBoy
+description: Multi-mode BedWars with teams, generators, chest shops and ScoreHud support.
+softdepend:
+  - CrazyParty
+  - ScoreHud
+  - FormAPI
+commands:
+  bedwars:
+    description: BedWars player and admin commands
+    usage: "/bw help"
+    aliases:
+      - bw
+    permission: crazybedwars.command
+permissions:
+  crazybedwars.command:
+    description: Access to the /bw command
+    default: true
+  crazybedwars.admin:
+    description: Access to the arena setup subcommands
+    default: op
